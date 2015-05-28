@@ -64,6 +64,11 @@ TC - This is needed for the Zebra2 web gui. It contains an array of up to 10 mil
 ### Parameter specification for a generic CS widget tool kit
 TC - I would like have a go at defining the parameter specification for the javascript widgets *before* we write them! I would like to make an OPI js loader that took an XML (or JSON) file containing a series of widgets with absolute placements, and created the javascript versions of these on a page. Hopefully we could make these parameters generic enough that they could be used in future versions of BOY as well. We could leave the layout information out for now and let that be defined in the HTML/JS/CSS.
 
+### How do VTypes map to EPICS V4 normative types?
+TC - This may be outside the scope of this, but it would be nice to consider that as we move to EPICS V4 normative types, they could be transferred with the same structure over webPODS. This would ease client development using those same structures...
+- https://github.com/diirt/diirt/wiki/JSON-serialization-for-vTypes-v1
+- http://epics-pvdata.sourceforge.net/alpha/normativeTypes/normativeTypes.html
+
 ## Resources
 - TC has a student starting 22/06/15 working for a year on the Zebra2 web gui
 - KS has a student starting ??? working for ??? on ???
