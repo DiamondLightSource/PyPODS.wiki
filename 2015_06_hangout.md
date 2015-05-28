@@ -17,11 +17,14 @@ TC - My understanding of the current implementation
 - Flowchart area widget: Drag blocks around and reconnect them, sending x, y, and routing to PVs
 - Text input, Text update, Combo box, LED group, Command button, Toggle button widgets: When you click on one of the blocks, open a new pane with some of these widgets in to allow you to configure the block
 - Graph widget: Graphing of a continuously growing waveform of points representing captured positions and times
+
 ### TC - AreaDetector configuration gui
 - As above, but each block is an areaDetector driver or plugin
+
 ### TC - Continuous Scan Server web gui and API
 - As above, but the flow chart is a hardware representation of what can be triggered by what
 - Also needs to accept RCP calls to do certain kinds of scan
+
 ### WR - Machine status display
 - Read only access to common machine pvs
 
